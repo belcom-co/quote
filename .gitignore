@@ -32,3 +32,10 @@ cors.json
 # 환경 변수 (혹시 추후 사용)
 .env
 .env.local
+
+# 서비스 계정 키 (절대 커밋 금지)
+keys/
+belcom-workspace/keys/
+*service-account*.json
+quote-f7608-firebase-adminsdk-*.json
+serviceAccountKey.json
